@@ -1,3 +1,14 @@
+name: DarkDungeons
+version: 1.12
+main: com.darkdungeons.DarkDungeons
+author: DARKMC
+
+description: A Minecraft 1.12.2 modular procedural dungeon generator that allows administrators to design custom dungeon rooms, mark room boundaries and connection points, save schematics, and randomly assemble compatible rooms into unique multi-room dungeons.
+
+softdepend:
+  - Multiverse-Core
+  - WorldEdit
+
 commands:
   dungeon:
     description: Main Dark Dungeons command.
