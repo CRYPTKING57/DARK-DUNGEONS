@@ -1,0 +1,20 @@
+commands:
+  dungeon:
+    description: Main Dark Dungeons command.
+    usage: /dungeon <help|room|generate|world>
+    aliases:
+      - dunge
+      - dgn
+
+permissions:
+  darkdungeons.admin:
+    description: Allows access to all Dark Dungeons administration commands.
+    default: op
+
+  darkdungeons.generate:
+    description: Allows players to generate dungeons.
+    default: op
+
+  darkdungeons.rooms:
+    description: Allows players to manage dungeon rooms.
+    default: op
