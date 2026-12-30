@@ -1,7 +1,10 @@
 /*
- *author: CRYPTKING57
- *date 12/30/2026
- *dark dungeons project
+ * Dark Dungeons
+ * Main plugin class
+ *
+ * Author: CRYPTKING57
+ * Version: 1.12
+ * Minecraft Compatibility: 1.12.2
  */
 package com.darkdungeons;
 
